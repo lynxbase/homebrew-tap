@@ -1,30 +1,30 @@
 class LynxdbAT2612 < Formula
   desc "Log analytics database in one binary, queried with OpenSearch PPL"
   homepage "https://lynxdb.org"
-  version "26.12.5.80"
+  version "26.12.6.17"
   license "Apache-2.0"
 
   keg_only :versioned_formula
 
   on_macos do
     on_arm do
-      url "https://github.com/lynxbase/lynxdb/releases/download/v26.12.5.80-stable/lynxdb-26.12.5.80-darwin-arm64.tar.gz"
-      sha256 "5b33e191f3ac98889c24282dce8fea661b9b2804f1b4d1b6bac68a091cc648f3"
+      url "https://github.com/lynxbase/lynxdb/releases/download/v26.12.6.17-stable/lynxdb-26.12.6.17-darwin-arm64.tar.gz"
+      sha256 "e0b6aa06784bad37ed38552404481c4c3e6c8f46f63bbf7cd1ec41b3859efc51"
     end
     on_intel do
-      url "https://github.com/lynxbase/lynxdb/releases/download/v26.12.5.80-stable/lynxdb-26.12.5.80-darwin-amd64.tar.gz"
-      sha256 "15d9033c3ac88b636e6ae20eb43c5fb56f1ca38be0247e189aca3c8b663c79d4"
+      url "https://github.com/lynxbase/lynxdb/releases/download/v26.12.6.17-stable/lynxdb-26.12.6.17-darwin-amd64.tar.gz"
+      sha256 "7cc0e37d011e03fd84844dd945249757d3871bf8aa05f9a57ac0e3eff4f1151a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lynxbase/lynxdb/releases/download/v26.12.5.80-stable/lynxdb-26.12.5.80-linux-arm64.tar.gz"
-      sha256 "7158cd65ba0728d35caf03fc71f4dc47950007cb95082f06d5b96e4d279cb96f"
+      url "https://github.com/lynxbase/lynxdb/releases/download/v26.12.6.17-stable/lynxdb-26.12.6.17-linux-arm64.tar.gz"
+      sha256 "e5ce24a4474d79c98fff88633c7f94827df87dc4aea016f5ed5d5d012a1ffa1c"
     end
     on_intel do
-      url "https://github.com/lynxbase/lynxdb/releases/download/v26.12.5.80-stable/lynxdb-26.12.5.80-linux-amd64.tar.gz"
-      sha256 "673d09f5a14c5d2769b12e53d627e74bd1fad3152dd3906a04afece25d08e10d"
+      url "https://github.com/lynxbase/lynxdb/releases/download/v26.12.6.17-stable/lynxdb-26.12.6.17-linux-amd64.tar.gz"
+      sha256 "4f3bebc1d7e2fce71ad3609e22fa92077b8600b210951462b96782bbc3b71acd"
     end
   end
 
